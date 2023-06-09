@@ -66,3 +66,122 @@ $ quit;
 下載Zabbix
 
 到 [zabbix官網](https://www.zabbix.com/)下載 [5.0LTS centos7的版本](https://www.zabbix.com/download?zabbix=5.0&os_distribution=centos&os_version=7&components=server_frontend_agent&db=mysql&ws=apache)
+
+```
+rpm -Uvh https://repo.zabbix.com/zabbix/5.0/rhel/7/x86_64/zabbix-release-5.0-1.el7.noarch.rpm
+yum clean all
+yum install zabbix-server-mysql zabbix-agent -y
+yum install centos-release-scl -y
+vim /etc/yum.repos.d/zabbix.repo
+```
+
+把 enable改成1
+
+```
+[zabbix-frontend]
+...
+enabled=1
+...
+```
+
+安裝前端軟體
+
+```
+$ yum install zabbix-web-mysql-scl zabbix-apache-conf-scl -y
+```
+
+導入 Zabbix 數據，並輸入剛剛設定的密碼 "password"
+
+```
+$ zcat /usr/share/doc/zabbix-server-mysql*/create.sql.gz | mysql -uzabbix -p zabbix_db
+```
+
+修改帳密
+
+```
+$ vim /etc/zabbix/zabbix_server.conf
+```
+
+新增DBPassword和修改DBName
+
+```
+DBName=zabbix_db   
+DBUser=zabbix       
+DBPassword=password 
+```
+
+修改時區
+
+```
+$ vim /etc/opt/rh/rh-php72/php-fpm.d/zabbix.conf
+php_value[date.timezone] = Asia/Taipei
+```
+
+重啟Zabbix
+```
+$ systemctl restart zabbix-server zabbix-agent httpd rh-php72-php-fpm
+$ systemctl enable zabbix-server zabbix-agent httpd rh-php72-php-fpm
+```
+
+在瀏覽器輸入自己的ip + Zabbix
+
+Zabbix 設定
+
+```
+Database type : MySQL
+Database host : localhost
+Database port : 0
+Database name : zabbix_db
+User : zabbix
+Password : password
+```
+
+設置完成後即可重複下一步到結束
+
+登入默認帳密
+
+```
+Username : Admin
+Password : zabbix
+```
+
+* 客戶端(另外兩台)
+
+* [在CentOS7上安裝和配置Zabbix](https://computingforgeeks.com/install-and-configure-zabbix-agent-on-centos/)
+
+下載安裝
+
+```
+$ yum install https://repo.zabbix.com/zabbix/5.0/rhel/7/x86_64/zabbix-release-$ 5.0-1.el7.noarch.rpm -y
+$ yum install vim zabbix-agent zabbix-sender -y
+```
+
+修改配置
+
+```
+$ vim /etc/zabbix/zabbix_agentd.conf
+
+Server=[伺服器IP]
+ServerActive=[伺服器IP]
+Hostname=[主機名稱]
+```
+
+啟動
+
+```
+$ sudo systemctl start zabbix-agent
+$ sudo systemctl enable zabbix-agent
+$ sudo systemctl status zabbix-agent
+```
+
+查看是否運作
+
+```
+$ netstat -tunlp | grep zabbix
+```
+
+伺服器端設定要連線的客戶端
+Configuration -> Hosts -> Create
+
+![image](https://github.com/Vialbum/Linux3classnote/assets/81508614/3fbca4c5-1f78-4d46-b62d-3fea9068dcba)
+
