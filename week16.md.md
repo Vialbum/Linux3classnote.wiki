@@ -18,12 +18,12 @@ hello.yml內容
 
 ```
 ---  # 代表文件開始
-- hosts: server1 # 應用在哪個主機，-後面記得要空白
-  remote_user: root # 遠端使用哪個使用者操作 # 這個可寫可不寫
+- hosts: servers 
+  remote_user: root 
 
   tasks:
-    - name: hello world # 工作名稱  # 不能使用tab，要用四個空白
-      command: /usr/bin/wall hello world # 執行的指令
+    - name: hello world 
+      command: /usr/bin/wall hello world 
 ```
 
 執行腳本
@@ -50,18 +50,18 @@ test.yml內容
 
 ```
 ---
-- hosts: server1
+- hosts: servers
   remote_user: root
   tasks:
-    - name: create new file  # 產生新檔案 (測試用)
-      file: name=/tmp/newfile state=touch  # 使用file模組產生
-    - name: create new user  # 產生使用者 (測試用)
-      user: name=test2 system=yes shell=/sbin/nologin  # 生成系統使用者
-    - name: install package # 安裝 httpd 套件
+    - name: create new file  
+      file: name=/tmp/newfile state=touch  
+    - name: create new user  
+      user: name=test2 system=yes shell=/sbin/nologin  
+    - name: install package 
       yum: name=httpd
-    - name: copy html # 將檔案複製到 app2 的指定資料夾
+    - name: copy html 
       copy: src=a.html dest=/var/www/html
-    - name: start service # 啟動 httpd 服務
+    - name: start service 
       service: name=httpd state=started
 ```
 
@@ -78,13 +78,13 @@ $ ansible-playbook test.yml
 * 如將剛才的 test.yml 新增一個 task，執行一個不存在的腳本 /usr/bin/somecommand：，雖然這個腳本執行失敗，但失敗後他會改執行 /bin/true，因此最後不會顯示錯誤提示
 ```
 ---
-- hosts: server1
+- hosts: servers
   remote_user: root
   tasks:
     - name: show date
       command: date
-    - name: run a shell script  # 省略前方的 tasks
-      shell: /usr/bin/somecommand || /bin/true  # 忽略錯誤
+    - name: run a shell script 
+      shell: /usr/bin/somecommand || /bin/true  
     - name: show hostname
       command: hostname
 ```
@@ -105,14 +105,14 @@ $ ansible-playbook test.yml
   remote_user: root
   tasks:
   # 編輯 copy html 的 task
-    - name: install package # 安裝 httpd 套件
+    - name: install package 
       yum: name=httpd
-    - name: copy html # 將檔案複製到 server1 的指定資料夾
+    - name: copy html 
       copy: src=/etc/httpd/conf/httpd.conf dest=/etc/httpd/conf
-      notify: restart httpd # 完成這邊就要執行下面的內容
+      notify: restart httpd 
     # 省略 start service 的 task
-  handlers: # 明確告訴電腦一定要執行這件事情
-    - name: restart httpd # 名字必須要和notify一樣
+  handlers: 
+    - name: restart httpd 
       service: name=httpd state=started # new line
 ```
 
@@ -124,4 +124,5 @@ $ ansible servers -m shell -a "netstat -tunlp | grep httpd"
 ```
 
 ## 範例5 : parameter 透過 {{}} 包著
+
 
