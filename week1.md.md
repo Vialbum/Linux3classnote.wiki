@@ -36,5 +36,4 @@ $ ifconfig
 
 回到windows連接IPv6打上 http://[IPv6 addr]
 
-到[dynv6網站](https://dynv6.com/zones)創辦帳號，可自訂名稱連線ipv6的網域
-省去輸入一大串網址
+到[dynv6網站](https://dynv6.com/zones)創辦帳號，可自訂名稱連線ipv6的網域，省去輸入一大串網址的麻煩
