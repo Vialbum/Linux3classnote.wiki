@@ -14,7 +14,7 @@
 | [第九週](week9.md) | 4月12日 | DockerFile、Docker-Compose、Jumpserver |
 | [第十週](week10.md) | 4月19日 | Jumpserver |
 | [第十一週](week11.md) | 4月26日 | Zabbix安裝設置 |
-| [第十二週](week12.md) | 5月3日 | zabbix  |
+| [第十二週](week12.md) | 5月3日 | Zabbix  |
 | [第十三週](week13.md) | 5月8日 | Zabbix  |
 | [第十四週](week14.md) | 5月17日 | 檔案管理、ACL、Ansible |
 | [第十五週](week15.md) | 5月24日  | Ansible |
