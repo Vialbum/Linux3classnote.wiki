@@ -97,5 +97,3 @@ docker ps -a -q
 ```
 docker rm `docker ps -a -q` #加上-f會連正在運行的容器一起刪除
 ```
-
-
