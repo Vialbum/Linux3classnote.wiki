@@ -2,6 +2,8 @@
 
 [教學網站](https://www.snel.com/support/install-lets-encrypt-centos-7/)
 
+* 開始前記得確認是否安裝Apache
+
 安裝套件
 ```
 $ sudo yum install epel-release mod_ssl certbot
