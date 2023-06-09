@@ -1,4 +1,4 @@
-# DNS_server
+# DNS server
 
 DNS server其實就是一個資料庫，裡面存domain name對應IP的資訊
 
