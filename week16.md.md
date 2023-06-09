@@ -1,5 +1,9 @@
 # Asinble playbook
 
+* [ansible的YAML介紹](https://www.youtube.com/watch?v=9n6tVVa9se8&list=PLOfJyn_hHwP_ATbd7GkDobQUiA2i7jLhN&index=11)
+* [ansible從入門到放棄-Masuri-51CTO博客](https://blog.51cto.com/11886307/2385720)
+* [最新ansible教學視頻（21集） - YouTube](https://www.youtube.com/playlist?list=PLOfJyn_hHwP_ATbd7GkDobQUiA2i7jLhN)
+
 收集主機的訊息
 
 ```
