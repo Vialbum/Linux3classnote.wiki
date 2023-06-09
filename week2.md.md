@@ -10,7 +10,7 @@ $ sudo yum install python-certbot-apache
 
 申請IPV6的憑證
 ```
-$ sudo certbot certonly --webroot -w /var/www/html -d nubletz.dynv6.net --email youremail@email.com --agree-tos
+$ sudo certbot certonly --webroot -w /var/www/html -d [你的網址] --email [你的信箱] --agree-tos
 ```
 
 更換憑證並重啟網頁伺服器(httpd)
