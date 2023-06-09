@@ -27,5 +27,5 @@
 
 ## 參考
 
-* [學長姐筆記](https://github.com/FUYUHSUAN/note/tree/master/110-2%E8%87%AA%E5%8B%95%E5%8C%96%E9%81%8B%E7%B6%AD) [學長姐筆記](https://github.com/istar0me/linux-note/blob/107-2/Ansible.md#ansible-playbooks)
+* [學長姐筆記1](https://github.com/FUYUHSUAN/note/tree/master/110-2%E8%87%AA%E5%8B%95%E5%8C%96%E9%81%8B%E7%B6%AD) [學長姐筆記2](https://github.com/istar0me/linux-note/blob/107-2/Ansible.md#ansible-playbooks)
 * [同學筆記](https://github.com/stereomp3/note/tree/main/linux#Linux%E7%B3%BB%E7%B5%B1%E8%87%AA%E5%8B%95%E5%8C%96%E9%81%8B%E7%B6%AD)
