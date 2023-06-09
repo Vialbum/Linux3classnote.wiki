@@ -14,3 +14,28 @@
 當有事情發生了(CPU不足、磁碟過載...)，用自動化的方式傳送email或是Line到負責人那裏
 
 申請密碼: [google application](https://accounts.google.com/signin/v2/challenge/pwd?TL=AG7eRGBC90AI0avzia3tk3BKNikl43pIRdQVlP-Wn17b8K4UNqG0NXT--mSG-CSc&cid=1&continue=https%3A%2F%2Fmyaccount.google.com%2Fapppasswords%3Fpli%3D1&flowName=GlifWebSignIn&ifkv=AQMjQ7Rb6G-SW9arLFVrVsozSYlLWL0mA7La0tPANx3AnR3SPT1o0KsTHKQ_fDElSi_bMeqQmFnVfw&rart=ANgoxcdxUvXg2fG67GbUbGGp5rBP4QL2tEtdWLC-P4Vp5YuaaFQFJtcivZ1phHGDrB_VoDqKtxEzTDyCBa6_FdgvtK-8EgDiSQ&sarp=1&scc=1&service=accountsettings&flowEntry=ServiceLogin)，選擇應用，然後點其他，打上隨便一個內容後按下生成就會拿到密碼
+
+* 記得開啟信箱二次驗證
+
+編輯/etc/mail.rc檔案，在文件最後加上
+
+```
+set smtp-use-starttls
+set ssl-verify=ignore
+set nss-config-dir=/etc/pki/nssdb/
+set from=[your email]
+set smtp=smtp://smtp.gmail.com:587
+set smtp-auth-user=[your email]
+set smtp-auth-password=[google application passwd]
+set smtp-auth=login
+```
+
+測試
+```
+$ echo "hello world" | mail -v -s "Test1234" [測試信箱]
+$ echo "hello world" | mail -v -s "Test1234" s110910541@student.nqu.edu.tw
+```
+
+# Zabbix
+
+使用zabbix做監控系統，需要三台虛擬機
