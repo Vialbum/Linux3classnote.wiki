@@ -9,6 +9,8 @@ $ yum install epel-release
 ```
 $ httpd -M | grep dav
 ```
+![image](https://github.com/Vialbum/Linux3classnote/assets/81508614/410f3d85-a629-4ad2-be90-70bb0f5bbab1)
+
 
 創建資料夾
 ```
