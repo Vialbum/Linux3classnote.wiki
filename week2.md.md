@@ -22,5 +22,5 @@ $SSLCACertificateFile /etc/letsencrypt/live/[你的網址]/fullchain.pem
 $ systemctl restart httpd
 ```
 
-便可開始以https進行安全連線
+便可開始以https進行安全連線(網址旁會多個鎖定符號)
 
