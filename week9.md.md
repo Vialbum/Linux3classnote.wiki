@@ -71,10 +71,13 @@ services:
 執行、查看與關閉
 
 ```
-docker-compose up -d  # -d: run in background
-docker-compose ps  # 查看有沒有跑起來
-docker-compose down  # 關閉所有docker-compose，一定要在有docker-compose.yml資料夾下執行
+$ docker-compose up -d  # -d: run in background
+$ docker-compose ps  # 查看有沒有跑起來
+$ docker-compose down  # 關閉所有docker-compose，一定要在有docker-compose.yml資料夾下執行
 ```
 
 
 # Jumpserver
+
+jumpServer可以幫忙紀錄所有事情，每個帳號分別做過的事和時間，可錄影，限制指令，讓使用者不能輸入危險的指令，可製作防火牆，只允許從 jumpserver 連入
+* [安裝jumpServer](https://github.com/wojiushixiaobai/Dockerfile)
