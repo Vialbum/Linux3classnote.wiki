@@ -9,7 +9,7 @@
 | [第四週](week4.md) | 3月8日 | Line+ChatGPT聊天 |
 | [第五週](week5.md) | 3月15日 | DNS server |
 | [第六週](week6.md) | 3月22日 | docker |
-| [第七週](week7.md) | 3月29日 | docker |
+| [第七週](week7.md) | 3月29日 | docker server |
 | 第八週 | 4月5日 |  |
 | [第九週](week9.md) | 4月12日 | DockerFile、Docker-Compose、Jumpserver |
 | [第十週](week10.md) | 4月19日 | Jumpserver |
