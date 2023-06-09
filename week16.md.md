@@ -125,4 +125,65 @@ $ ansible servers -m shell -a "netstat -tunlp | grep httpd"
 
 ## 範例5 : parameter 透過 {{}} 包著
 
+編輯 test.yml 檔案
 
+```
+---
+- hosts: servers
+  remote_user: root
+  tasks:
+  - name: install new package
+    yum: name={{ pkgname }}
+
+  handlers:
+    - name: restart httpd
+      service: name=httpd state=started
+```
+
+帶入 Argument 有三種方法
+
+* 優先順序：方法 1 > 2 > 3
+
+### 方法1：在呼叫時才帶入 argument
+
+-e：指定 argument
+
+```
+$ ansible-playbook -e pkgname=vsftpd test.yml
+```
+
+### 方法2：直接在 yml 檔案內加入 vars 區塊
+
+```
+---
+- hosts: servers
+  remote_user: root
+  vars:
+  - pkgname1: vsftpd
+  - pkgname2: joe
+  tasks:
+  # 省略前方的 tasks
+  - name: install new package
+    yum: name={{ pkgname1 }}
+  - name: install new package
+    yum: name={{ pkgname2 }}
+
+  handlers:
+    - name: restart httpd
+      service: name=httpd state=started
+```
+
+方法3：針對主機設置 argument
+在 /etc/ansible/hosts 後面新增 argument
+
+```
+[app1]
+192.168.56.102:2222 
+
+[app2]
+192.168.56.104
+
+[myapp]
+192.168.56.102:2222 pkgname=joe
+192.168.56.104 pkgname=vsftpd
+```
