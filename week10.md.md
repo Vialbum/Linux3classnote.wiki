@@ -32,4 +32,24 @@ Sessions audit -> Commands -> 要查看的Mary的Goto
 
 點選replay，即可查看Mary所做過的動作。
 
+* 命令阻擋
+
+Console -> Assets -> Command Filters -> create
+
+```
+Name : ForMary
+User : Mary
+Nodes : Default
+Asset : centos7-2
+System user : user
+```
+
+![image](https://github.com/Vialbum/Linux3classnote/assets/81508614/2b46e27c-099d-46d4-9819-5e7e420f9d01)
+
+
+點選 ForMary -> update
+
+![image](https://github.com/Vialbum/Linux3classnote/assets/81508614/7b84e83c-fcf4-4830-a22b-03c476d770b5)
+
+設置完畢即可限制命令
 
