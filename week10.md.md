@@ -13,5 +13,7 @@ System user : user
 
 換成mary登入
 Web Terminal -> centos7-2
+
 ![image](https://github.com/Vialbum/Linux3classnote/assets/81508614/ae4cc749-1753-4a8f-a0bb-5d7c501a87c3)
+
 ![image](https://github.com/Vialbum/Linux3classnote/assets/81508614/cd1ef658-74eb-4fd6-9991-6af8d7e80176)
