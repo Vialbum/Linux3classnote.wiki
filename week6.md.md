@@ -10,6 +10,7 @@ docker最主要的技術有兩個: 隔離和Cgroup
 
 一定要讓他持續做一件事情，若是沒有做，就會結束。
 
+## 請注意虛擬機架設時最大容量限制
 
 * [docker安裝](https://docs.docker.com/engine/install/centos/)
 
@@ -39,10 +40,28 @@ $ sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/do
 $ sudo yum install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 ```
 
-確認安裝成功
+確認安裝成功，此命令測試會打印一條確認消息並退出。
 
 ```
 $ sudo systemctl start docker # 啟動docker
 $ sudo docker run hello-world # 執行hello world (docker)內建
 ```
-此命令測試會打印一條確認消息並退出。
+
+* 操作指令
+
+查看系統中有沒有任何的鏡像檔案
+
+```
+$ docker images
+```
+
+抓取 docker 鏡像檔
+```
+docker pull centos:centos7.9.2009
+```
+
+運行docker
+
+```
+$ docker run centos:centos7.9.2009 echo "hello"
+```
