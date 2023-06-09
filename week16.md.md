@@ -34,6 +34,12 @@ $ ansible-playbook -C hello.yml
 
 ## 範例2：自動產生網頁
 
+創建a.html網頁
+
+```
+$ echo "Hi" > a.html
+```
+
 編輯test.yml檔案
 
 ```
@@ -65,7 +71,11 @@ test.yml內容
 $ ansible-playbook test.yml
 ```
 
+## 範例3 : 忽略錯誤
 
+* 當test.yml中的某個錯誤能夠忽略，可以在後方加入 || /bin/true
+代表當前方的程式碼失敗時會執行它，不會讓整個腳本都不能執行
 
-
+* 如將剛才的 test.yml 新增一個 task，執行一個不存在的腳本 /usr/bin/somecommand：
+雖然這個腳本執行失敗，但失敗後他會改執行 /bin/true，因此最後不會顯示錯誤提示
 
