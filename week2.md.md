@@ -7,7 +7,6 @@
 安裝套件
 ```
 $ sudo yum install epel-release mod_ssl certbot
-$ sudo yum install python-certbot-apache
 ```
 
 申請IPV6的憑證
