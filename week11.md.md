@@ -185,3 +185,36 @@ Configuration -> Hosts -> Create
 
 ![image](https://github.com/Vialbum/Linux3classnote/assets/81508614/3fbca4c5-1f78-4d46-b62d-3fea9068dcba)
 
+設置
+
+Host
+```
+Host name : CentOS 7-2   # 要被監控的虛擬機的名字
+
+Groups : Linux servers
+Interfaces : 
+	Agent : 192.168.114.129       # 要被監控的虛擬機的IP
+```
+
+![image](https://github.com/Vialbum/Linux3classnote/assets/81508614/3fbda795-a69d-429e-bce8-7cdd29ee90cd)
+
+
+Templates
+
+```
+Link new templates : Template OS Linux by Zabbix agent
+```
+![image](https://github.com/Vialbum/Linux3classnote/assets/81508614/ac66180b-66df-434d-a7a4-c1cd89a664fc)
+
+設置完畢
+
+![image](https://github.com/Vialbum/Linux3classnote/assets/81508614/c45d505e-4572-4ede-980e-6d816f634fe2)
+
+重複操作到第三台虛擬機上
+
+在server端上安裝手動測試client端的套件
+
+```
+$ yum install zabbix_get -y 
+$ zabbix_get -s 192.168.153.128 -p 10050 -k "system.hostname"  # 詢問client hostname
+```
