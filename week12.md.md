@@ -19,7 +19,7 @@ $ sudo systemctl start zabbix-agent
 
 使用template讓我們可以擁有很多監控項，下面介紹自己手動配置監控item
 
-[配置監控項與觸發器（CPU使用率）](https://www.yuque.com/fenghuo-tbnd9/ffmkvs/pspogt)
+* [配置監控項與觸發器（CPU使用率）](https://www.yuque.com/fenghuo-tbnd9/ffmkvs/pspogt)
 
 
 手動查看監控項，每個監控項都有對應的key
