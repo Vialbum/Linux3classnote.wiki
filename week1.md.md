@@ -6,6 +6,7 @@
 
 ![image](https://github.com/Vialbum/Linux3classnote/assets/81508614/2d867193-eea8-4b74-bb4b-dcc775ee22c6)
 
+
 * linux設置(網路設置為橋接)
 
 關閉防火牆
