@@ -44,7 +44,7 @@ $ echo "hi 123" > hi.htm
 
 ![image](https://github.com/Vialbum/Linux3classnote/assets/81508614/567b230a-3711-43fc-8361-dc97c97258a4)
 
-* 負載均衡器(Load balancer)
+## 負載均衡器(Load balancer)
 
 * [RHEL / CentOS 用 HAProxy 實現網站平衡負載](https://www.ltsplus.com/linux/rhel-centos-load-balancer-haproxy)
 
@@ -95,7 +95,7 @@ $ systemctl start haproxy
 $ netstat -tunlp | grep 8080
 ```
 
-雲端備份
+## 雲端備份
 
 到 [Docker Hub](https://hub.docker.com/) 註冊
 
