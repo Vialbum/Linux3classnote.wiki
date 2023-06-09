@@ -7,7 +7,7 @@
 收集主機的訊息
 
 ```
-$ ansible server1 -m setup 
+$ ansible servers -m setup 
 ```
 
 ## 範例1 : Hello world
