@@ -32,8 +32,7 @@ set smtp-auth=login
 
 測試
 ```
-$ echo "hello world" | mail -v -s "Test1234" [測試信箱]
-$ echo "hello world" | mail -v -s "Test1234" s110910541@student.nqu.edu.tw
+$ echo "hello world" | mail -v -s "Test1234" [你的信箱]
 ```
 
 # Zabbix
