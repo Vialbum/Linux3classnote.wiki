@@ -46,8 +46,7 @@ $ sudo chown zabbix:zabbix /usr/lib/zabbix/alertscripts/line_notify.sh
 $ /usr/lib/zabbix/alertscripts/line_notify.sh "send from centos7"
 ```
 
-設定Media types，裡面設定要傳送Line的對象和參數設定
-設定一個參數{ALERT.MESSAGE}
+設定Media types，裡面設定要傳送Line的對象和參數設定，參數{ALERT.MESSAGE}
 ```
 Name：Line Notify
 Type：Script
