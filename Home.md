@@ -21,3 +21,6 @@
 | [第十六週](week16.md) | 5月31日 | Ansible playbook |
 | 第十七週 | 6月7日 |   |
 | 第十八週 | 6月14日 |   |
+
+# 上課錄影
+[播放清單](https://youtube.com/playlist?list=PLBVm7xX7u7m5oGTzaSMGUPlWUTWa8nFH0)
