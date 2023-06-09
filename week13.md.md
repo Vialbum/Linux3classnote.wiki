@@ -76,4 +76,4 @@ Send to ：Line
 設定完成使用下面指令做測試
 ```
 $ cat /dev/urandom | md5sum
-``
+```
