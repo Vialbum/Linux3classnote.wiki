@@ -60,4 +60,9 @@ Expression : {Centos7-2:system.cpu.util[,idle].avg(1m)}>=5
 $ cat /dev/urandom | md5sum
 ```
 
-過一陣子，就可以從 monitor/dashboard裡面看到 cpu_uitilization_rate..... waring的警告
+過一陣子，就可以從 monitor/dashboard裡面看到 cpu_uitilization_rate，waring的警告
+
+## Email接收異常
+
+* [編寫發郵件腳本](https://www.yuque.com/fenghuo-tbnd9/ffmkvs/mempmphi0ozeckdf#JqvfB)從2.4開始做即可
+
