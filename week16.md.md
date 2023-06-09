@@ -6,7 +6,7 @@
 $ ansible server1 -m setup 
 ```
 
-* 範例1 : Hello world
+## 範例1 : Hello world
 
 編輯hello.yml檔案
 
@@ -32,7 +32,7 @@ hello.yml內容
 $ ansible-playbook -C hello.yml
 ```
 
-* 範例2：自動產生網頁
+## 範例2：自動產生網頁
 
 編輯test.yml檔案
 
