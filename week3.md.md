@@ -122,3 +122,18 @@ $ sed -i 's/Alan/Tom/' setting.conf  # 修改原始檔案，且顯示修改檔�
 * [正則表達式–語法-菜鳥教程](https://www.runoob.com/regexp/regexp-syntax.html)
 * [Linux Regular Expression Tutorial: Grep Regex Example](https://www.guru99.com/linux-regular-expressions.html)
 
+特殊符號 | 解釋
+-- | --
+. | 代表除了\n以外的任意的字元
+^... | 匹配以...為開頭
+...$ | 匹配以...為結尾
+* | 重複前面的字0次或任意次
+\ | 將下一个字符標記或下一個為特殊符號(例如空白)
+[ ] | 代表匹配其中的任何一個字符
+^$ | 代表空白行
+
+d | delet(刪除)，代表匹配到的就刪掉
+
+.* | 從第一個到最後
+
+& | 代表匹配到的所有內容
