@@ -134,3 +134,64 @@ $ sed -i 's/Alan/Tom/' setting.conf  # 修改原始檔案，且顯示修改檔�
 | d | delet(刪除)，代表匹配到的就刪掉 |
 | .* | 從第一個到最後 |
 | & | 代表匹配到的所有內容 |
+
+d: delet(刪除)
+```
+$ cat <<EOF >b.txt
+> aa
+> 
+> 
+> abb
+> EOF
+$ sed '/^$/d' b.txt
+aa
+abb
+```
+
+字串抓取
+```
+$ echo "1234abc" | grep ".*"   
+1234abc
+
+$ echo "1234abc" | grep "3.*"  
+1234abc
+```
+
+特殊符號處裡，加上\
+```
+$ cat bb
+abc d e123
+aaa
+
+$ sed 's#abc\ d#a\ bcd#' bb     # 使用#隔開，比較好區分
+a bcd e123
+aaa
+```
+
+去除空白，[ \t]代表匹派其中任何一個字，這邊匹配空白和tab
+```
+$ cat cc
+  aa
+aa
+    bb
+bb
+	cc
+cc
+$ sed 's#^[ \t]*##' cc
+aa
+aa
+bb
+bb
+cc
+cc
+$ sed '#^[ \t]*#d' cc
+```
+
+&: 代表匹配到的所有文字，.*代表所有文字
+```
+$ echo "1234" | sed 's/.*/(&)/'
+(1234)
+
+$ echo "1234" | sed 's/.*/#&/'  # 可以把shell內容加上註解
+#1234
+```
