@@ -38,3 +38,31 @@ $ echo "hello world" | mail -v -s "Test1234" [你的信箱]
 # Zabbix
 
 使用zabbix做監控系統，需要三台虛擬機
+
+* [Centos7系统安装Zabbix](https://cloud.tencent.com/developer/article/1943154)
+
+安裝zabbix server和agent
+
+```
+$ sudo yum install mariadb-server mariadb -y
+```
+
+初始化mariadb數據庫並配置root密碼，除了設定root外，其他選項Disallow root和Remove test選n，其他都Enter跳過
+
+```
+$ mysql_secure_installation 
+```
+
+登入db
+
+```
+$ mysql -u root -p
+$ create database zabbix_db character set utf8 collate utf8_bin;
+$ create user zabbix@localhost identified by 'password';  # 設定密碼為password
+$ grant all privileges on zabbix_db.* to zabbix@localhost;  # 讓zabbix使用zabbix_db全部權限
+$ quit;
+```
+
+下載Zabbix
+
+到 [zabbix官網](https://www.zabbix.com/)下載 [5.0LTS centos7的版本](https://www.zabbix.com/download?zabbix=5.0&os_distribution=centos&os_version=7&components=server_frontend_agent&db=mysql&ws=apache)
