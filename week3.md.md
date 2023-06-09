@@ -55,7 +55,7 @@ $ systemctl restart httpd
 
 # Sed
 
-[Linux sed 字串取代用法與範例](https://shengyu7697.github.io/linux-sed/)
+* [Linux sed 字串取代用法與範例](https://shengyu7697.github.io/linux-sed/)
 
 Linux三劍客  awk/grep/sed
 
@@ -119,5 +119,6 @@ $ sed -i 's/Alan/Tom/' setting.conf  # 修改原始檔案，且顯示修改檔�
 
 # 正規表達式
 
-[正則表達式–語法-菜鳥教程](https://www.runoob.com/regexp/regexp-syntax.html)
-[Linux Regular](https://www.guru99.com/linux-regular-expressions.html)
+* [正則表達式–語法-菜鳥教程](https://www.runoob.com/regexp/regexp-syntax.html)
+* [Linux Regular Expression Tutorial: Grep Regex Example](https://www.guru99.com/linux-regular-expressions.html)
+
