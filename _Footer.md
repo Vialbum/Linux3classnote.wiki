@@ -1,1 +1,1 @@
-[HOME](https://github.com/Vialbum/Linux3classnote/wiki)
+# [Home](https://github.com/Vialbum/Linux3classnote/wiki)
