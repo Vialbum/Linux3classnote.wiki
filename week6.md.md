@@ -10,7 +10,7 @@ docker最主要的技術有兩個: 隔離和Cgroup
 
 一定要讓他持續做一件事情，若是沒有做，就會結束。
 
-## 請注意虛擬機架設時最大容量限制
+## 繼續操作前請注意虛擬機架設時最大容量限制
 
 * [docker安裝](https://docs.docker.com/engine/install/centos/)
 
