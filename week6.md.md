@@ -65,3 +65,37 @@ docker pull centos:centos7.9.2009
 ```
 $ docker run centos:centos7.9.2009 echo "hello"
 ```
+
+查看docker process
+
+```
+$ docker ps     # 查看目前執行的行程(查看容器狀態)
+$ docker ps -a  # 查看有執行過的行程
+```
+
+docker刪除容器或鏡像或是行程
+
+```
+$ docker rm [name]
+$ docker rm [ID]  # ID 可以只打前面幾個字就好
+```
+
+產生新的鏡像
+
+```
+docker commit b1 busybox:0.1  # 把目前b1的container產生新鏡像，名稱為busybox:0.1
+```
+
+確認容器狀態
+
+```
+docker ps -a -q
+```
+
+刪除容器
+
+```
+docker rm `docker ps -a -q` #加上-f會連正在運行的容器一起刪除
+```
+
+
