@@ -143,7 +143,6 @@ $ ansible server1 -m ping  # -m代表module，這裡使用ping module
 $ ansible servers -m ping
 ````
 
-> ansible test
 
 ansible操作有兩種模式:
 
