@@ -1,3 +1,32 @@
 # docker
 
+docker最主要的技術有兩個: 隔離和Cgroup
+
+傳統虛擬化(virtual box、vmware、KVM...)的技術和容器(docker)的技術比對，VM的Hypervisor很吃資源，因為這個是在模擬硬體，但安全性會比較高
+
+![image](https://github.com/Vialbum/Linux3classnote/assets/81508614/18adeb6a-8fa7-4bc1-96d0-8ad07da8a626)
+
+可以在虛擬機裡較輕量化的在架設虛擬機，也可以很簡單的移除，亦可以切割成很多空間。
+
+一定要讓他持續做一件事情，若是沒有做，就會結束。
+
+
 * [docker安裝](https://docs.docker.com/engine/install/centos/)
+
+卸載舊版本
+```
+$ sudo yum remove docker \
+                  docker-client \
+                  docker-client-latest \
+                  docker-common \
+                  docker-latest \
+                  docker-latest-logrotate \
+                  docker-logrotate \
+                  docker-engine
+```
+
+設置儲存庫
+```
+$ sudo yum install -y yum-utils
+$ sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
+```
