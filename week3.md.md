@@ -93,8 +93,8 @@ echo "your age is: " $age
 EOF
 ```
 
- [Yy]* ): 一開始開頭輸入Y或是y就可以繼續
- * ): 等於 c 的default，輸入其他的就直接離開
+`[Yy]* )`: 一開始開頭輸入Y或是y就可以繼續
+`* )`: 等於 c 的default，輸入其他的就直接離開
 ```
 read -p "Do you want to continue? (Y/y for Yes, any other key for No)" answer
     case $anwer in
