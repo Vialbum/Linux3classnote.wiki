@@ -14,6 +14,7 @@ docker最主要的技術有兩個: 隔離和Cgroup
 * [docker安裝](https://docs.docker.com/engine/install/centos/)
 
 卸載舊版本
+
 ```
 $ sudo yum remove docker \
                   docker-client \
@@ -26,7 +27,22 @@ $ sudo yum remove docker \
 ```
 
 設置儲存庫
+
 ```
 $ sudo yum install -y yum-utils
 $ sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
 ```
+
+安裝docker
+
+```
+$ sudo yum install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+```
+
+確認安裝成功
+
+```
+$ sudo systemctl start docker # 啟動docker
+$ sudo docker run hello-world # 執行hello world (docker)內建
+```
+此命令測試會打印一條確認消息並退出。
