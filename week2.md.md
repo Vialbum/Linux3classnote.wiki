@@ -1,6 +1,6 @@
 # https連線
 
-[教學網站](https://www.snel.com/support/install-lets-encrypt-centos-7/)
+* [教學網站](https://www.snel.com/support/install-lets-encrypt-centos-7/)
 
 * 開始前記得確認是否安裝Apache
 
