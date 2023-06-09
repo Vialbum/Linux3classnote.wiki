@@ -59,7 +59,7 @@ $ systemctl restart httpd
 
 Linux三劍客  awk/grep/sed
 
-sed在寫腳本的時候常用
+sed在寫腳本的時候經常使用
 ```
 $ cat <<EOF >settings.conf  # 把下面的內容放到settings.conf，直到打EOF
 > name: Alan
